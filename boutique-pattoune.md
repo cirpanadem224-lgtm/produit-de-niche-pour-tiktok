@@ -23,6 +23,6 @@ Les prix sont des propositions : à vérifier contre le coût fournisseur (viser
 - [ ] Ajouter les photos des produits
 - [ ] Régler le paiement et la livraison
 - [ ] Connecter le canal TikTok
-- [x] Design de la page d'accueil (couleurs chaudes, brosse vapeur en avant, « Pourquoi Pattoune », FAQ) : enregistré, à publier
+- [x] Design de la page d'accueil (couleurs chaudes, brosse vapeur en avant, « Pourquoi Pattoune », FAQ) : publié
 - [ ] Passer la langue par défaut de la boutique en français (Paramètres → Langues)
 - [ ] Choisir un forfait Shopify (la boutique est en essai)

@@ -18,9 +18,11 @@ Les prix sont des propositions : à vérifier contre le coût fournisseur (viser
 
 ## Reste à faire
 
-- [ ] Sauvegarder la boutique sur un compte Shopify
+- [x] Sauvegarder la boutique sur un compte Shopify
 - [ ] Relier les produits à un fournisseur (Shopify Collective, Syncee, DropCommerce…)
 - [ ] Ajouter les photos des produits
 - [ ] Régler le paiement et la livraison
 - [ ] Connecter le canal TikTok
-- [ ] Design de la boutique (en attente : le connecteur Shopify doit être reconnecté)
+- [x] Design de la page d'accueil (couleurs chaudes, brosse vapeur en avant, « Pourquoi Pattoune », FAQ) : enregistré, à publier
+- [ ] Passer la langue par défaut de la boutique en français (Paramètres → Langues)
+- [ ] Choisir un forfait Shopify (la boutique est en essai)

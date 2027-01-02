@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:Bangers;src:url(fonts/bangers.woff2)}@font-face{font-family:Nunito;font-weight:900;src:url(fonts/nunito.woff2)}body{margin:0}</style><canvas id=k width=2160 height=1920></canvas><script src=lib.js></script><script>
+window.go=async()=>{c=k.getContext('2d');c.fillStyle='#8a86b8';c.fillRect(0,0,2160,1920);
+fig('mika',{x:250,y:560,s:.95,t:1,e:{mouth:'grin',brow:.6},tx:.3});
+fig('ren',{x:700,y:560,s:.95,t:1,e:{brow:.5,look:[.3,0]},tx:-.3,combBack:1});
+fig('mika',{x:1230,y:420,s:2,t:1,bust:1,e:{mouth:'shout',brow:1,talk:.5},tx:.5});
+fig('ren',{x:1800,y:420,s:2,t:1,bust:1,e:{brow:.6,mouth:'flat'},tx:-.6});
+beast(350,1500,270,1,{});cat(850,1800,1,1,{});cat(1150,1800,.9,1,{matted:1,open:.6});at(1400,1500,1,0,()=>brush());at(1500,1250,1,.2,()=>comb());
+fig('mika',{x:1750,y:1420,s:.7,t:1,back:1});fig('ren',{x:2000,y:1420,s:.7,t:1,back:1})}
+</script>
